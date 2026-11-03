@@ -16,12 +16,12 @@ Aim at a log of a fallen tree and hold right-click. The log follows where you lo
 
 Hook Head:
 
-![Hook Head recipe](images/recipe_hook_head.png)
+<img src="images/recipe_hook_head.png" alt="Hook Head recipe" width="300">
 
 Hook Handle:
 
-![Hook Handle recipe](images/recipe_hook_handle.png)
+<img src="images/recipe_hook_handle.png" alt="Hook Handle recipe" width="300">
 
 Put the two together, anywhere in the grid, to make the Log Hook:
 
-![Log Hook recipe](images/recipe_log_hook.png)
+<img src="images/recipe_log_hook.png" alt="Log Hook recipe" width="300">

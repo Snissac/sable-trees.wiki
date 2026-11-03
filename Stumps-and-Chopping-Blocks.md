@@ -2,12 +2,16 @@
 
 ## Stumps
 
+<img src="images/stump.png" alt="A stump with its roots" width="160">
+
 When a tree falls, the stump stays, roots and all.
 
 - **Hard to pull out:** with its roots, a stump takes 6 times as long by hand, 4 times with an axe and 2 times with a pickaxe.
 - **Roots:** right-click with a shovel to dig them out. The stump then breaks a bit faster, and the ground under it can be broken.
 
 ## Chopping block
+
+<img src="images/chopping_block.png" alt="A chopping block" width="160">
 
 Right-click a stump with an axe to level it into a chopping block.
 
@@ -23,6 +27,8 @@ If Farmer's Delight is installed, the chopping block also works as a cutting boa
 After 32 food cuts, the block is too dirty for food. It can still split logs. The dirt can't be cleaned, so make a new one from another stump.
 
 ## Rot or regrow
+
+<img src="images/rotten_stump.png" alt="A rotten stump" width="160">
 
 Left alone, most stumps slowly rot into a mossy stump that drops bone meal and mushrooms. It takes about 5 Minecraft days on average, and rain speeds it up.
 
