@@ -9,7 +9,7 @@ Aim at a log of a fallen tree and hold right-click. The log follows where you lo
 - You drag at a reduced walking speed.
 - It pulls hard sideways but lifts little: you can raise a short log, while a whole tree stays on the ground with only its end coming up.
 - It lets go if the log gets too far from where you're aiming, if you switch items or if the block you hooked breaks.
-- It doesn't pull while you're standing on the same log.
+- It only pulls with your feet on the ground, in water, while climbing or while flying. It doesn't pull while you're in the air or standing on the same log.
 - It works with any log, stripped or not, and has 250 uses. Each grab uses one.
 
 ## Recipes
