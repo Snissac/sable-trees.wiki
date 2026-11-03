@@ -1,1 +1,42 @@
-Welcome to the sable-trees wiki!
+![Sable Trees](images/title.png)
+
+Trees don't just pop into items anymore. You cut them down like a real lumberjack, and they fall for real, with full [Sable](https://www.curseforge.com/minecraft/mc-mods/sable) physics.
+
+This wiki has two parts. Use the sidebar, or start here:
+
+## Player guide
+
+How to play with the mod, no files involved.
+
+| Page | What it covers |
+|---|---|
+| [Felling Trees](Felling-Trees) | The notch, the back cut and 2x2 trunks |
+| [When a Tree Lands](When-a-Tree-Lands) | Dominoes, snapping branches, damage, rivers and TNT |
+| [Fallen Trees](Fallen-Trees) | Chopping them up, decay and wax |
+| [Stumps and Chopping Blocks](Stumps-and-Chopping-Blocks) | Roots, splitting planks, rotting and regrowing |
+| [Log Hook](Log-Hook) | Dragging logs around, and its recipes |
+| [Advancements](Advancements) | The list, without the secret ones |
+| [Other Mods](Other-Mods) | Create, Aeronautics, Farmer's Delight, Bountiful Fares, Dynamic Trees |
+
+## Modpack makers and developers
+
+Files, commands and code.
+
+| Page | What it covers |
+|---|---|
+| [Config](Config) | Every option in the config file |
+| [Commands](Commands) | Live tuning with `/sabletrees` |
+| [Block Tags](Block-Tags) | Adding trees and attachments from a datapack |
+| [Physics Properties](Physics-Properties) | Weight, friction and floating, and what other mods can change |
+| [Recipes](Recipes) | Changing or removing the recipes |
+| [Mod Integration](Mod-Integration) | Supporting your own tree mod from Java |
+
+## Links
+
+- [Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/sable-trees)
+- [Report a bug](https://github.com/Snissac/sable-trees/issues)
+- [Discord](https://discord.gg/7hxAvf3xPr)
+
+Requires Minecraft 1.21.1, NeoForge and Sable. These pages describe version 0.5.0.
+
+*Sable Trees is an add-on and is not affiliated with the Sable team.*
