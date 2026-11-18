@@ -28,7 +28,7 @@ Depend on Sable Trees as an optional or required mod, and only load this class w
 
 | Value | Meaning |
 |---|---|
-| `DEFAULT` | The normal rule: notch, back cut, pruning |
+| `DEFAULT` | The normal rule: notch, felling cut, pruning |
 | `INSTANT_NOTCH` | One hit notches and fells toward the player, for thin trunks |
 | `THICK` | The hit notches a whole layer, from `thickLayer` |
 | `PRUNE` | A branch: break it, and what lost its support falls, through `prune` |
@@ -45,6 +45,8 @@ Depend on Sable Trees as an optional or required mod, and only load this class w
 | `dissolveTiny(level, blocks, dropAt)` | `false` | Remove a piece too small to be worth a physics body |
 | `notchBase(original)` | `null` | Your own notched block instead of the core's |
 | `rottenLogBase(source)` | `null` | Your own rotten log instead of the core's |
+| `woodTextures(original)` | `null` | Textures for the core's stump blocks made from your log (side, top, stripped side, stripped top), when the core can't read them from the log's model. Since 0.6.0 |
+| `isThin(original)` | `false` | Your log is thin (8 px, like the Bountiful Fares fruit logs): its stumps use the thin shapes. Since 0.6.0 |
 
 ## Example
 

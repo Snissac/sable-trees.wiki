@@ -11,3 +11,5 @@ A falling tree is a real physics object, so what happens next depends on how it 
 - **TNT:** explosions launch trees instead of only breaking them.
 - **Plants in the way:** bamboo and similar plants break as the tree passes through.
 - **Bees:** bee nests fall with their tree, and the bees are not happy about it.
+- **Lightning:** a struck tree cracks at the base and comes down with its crown on fire. A lightning rod nearby keeps it standing.
+- **Crowded forests:** a falling tree takes only its own crown and tears through its neighbors' leaves.

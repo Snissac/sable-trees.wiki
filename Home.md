@@ -10,13 +10,13 @@ How to play with the mod, no files involved.
 
 | Page | What it covers |
 |---|---|
-| [Felling Trees](Felling-Trees) | The notch, the back cut and 2x2 trunks |
-| [When a Tree Lands](When-a-Tree-Lands) | Dominoes, snapping branches, damage, rivers and TNT |
+| [Felling Trees](Felling-Trees) | The notch, the felling cut and 2x2 trunks |
+| [When a Tree Lands](When-a-Tree-Lands) | Dominoes, snapping branches, damage, rivers, TNT and lightning |
 | [Fallen Trees](Fallen-Trees) | Chopping them up, decay and wax |
 | [Stumps and Chopping Blocks](Stumps-and-Chopping-Blocks) | Roots, splitting planks, rotting and regrowing |
 | [Log Hook](Log-Hook) | Dragging logs around, and its recipes |
 | [Advancements](Advancements) | The list, without the secret ones |
-| [Other Mods](Other-Mods) | Create, Aeronautics, Farmer's Delight, Bountiful Fares, Dynamic Trees |
+| [Other Mods](Other-Mods) | Create, Aeronautics, Farmer's Delight, Bountiful Fares, Ecologics, Regions Unexplored, Dynamic Trees |
 
 ## Modpack makers and developers
 
@@ -35,8 +35,8 @@ Files, commands and code.
 
 - [Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/sable-trees)
 - [Report a bug](https://github.com/Snissac/sable-trees/issues)
-- [Discord](https://discord.gg/7hxAvf3xPr)
+- [Discord](https://discord.gg/sRV7WqwNC7)
 
-Requires Minecraft 1.21.1, NeoForge and Sable. These pages describe version 0.5.0.
+Requires Minecraft 1.21.1, NeoForge and Sable. These pages describe version 0.6.0.
 
 *Sable Trees is an add-on and is not affiliated with the Sable team.*
