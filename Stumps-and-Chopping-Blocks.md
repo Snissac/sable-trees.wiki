@@ -7,6 +7,7 @@
 When a tree falls, the stump stays, roots and all, with the bark of the tree it came from.
 
 - **Hard to pull out:** with its roots, a stump takes 6 times as long by hand, 4 times with an axe and 2 times with a pickaxe.
+- **No support:** if the block under it is gone, the stump falls.
 - **Roots:** right-click with a shovel to dig them out. The stump then breaks a bit faster, and the ground under it can be broken.
 
 ## Chopping block
@@ -30,6 +31,6 @@ After 32 food cuts, the block is too dirty for food. It can still split logs. Th
 
 <img src="images/rotten_stump.png" alt="A rotten stump" width="160">
 
-Left alone, most stumps slowly rot into a mossy stump that drops bone meal and mushrooms. It takes about 5 Minecraft days on average, and rain speeds it up.
+Left alone, most stumps slowly rot into a mossy stump that drops bone meal and mushrooms. It takes about 5 Minecraft days on average, and rain speeds it up. You can change that in the [Config](Config).
 
 Some stumps grow a new tree of the same kind instead, about 1 in 4. A stump without its roots never regrows.

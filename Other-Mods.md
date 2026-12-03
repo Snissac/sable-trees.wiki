@@ -4,8 +4,8 @@ Trees from other mods work if they use the standard log and leaf tags. Their stu
 
 ## Create and Create Aeronautics
 
-- **Mechanical saw on a standing tree:** cuts it the usual way, with no notch.
-- **Mechanical saw on a fallen tree:** depends on the **Saw on fallen trees** option (see [Config](Config)). **WHOLE**, the default, turns the whole tree into items at once. **SINGLE** only cuts the block it touches, so you can push a trunk through the saw like a sawmill. This applies to saws that stay in place.
+- **Mechanical saw on a standing tree:** fells it, leaving a stump.
+- **Mechanical saw on a fallen tree:** cuts one block at a time, like a sawmill. You can change both in the [Config](Config).
 - **Handles and Kinetic Grip:** they can move fallen trees. Hold right-click **while sneaking**, with an empty hand; without sneaking, a handle moves you instead.
 
 Add-ons that change how heavy blocks are or how they float can change how fallen trees float and knock each other over. Snapping branches and fall damage always use Sable Trees' own values.
@@ -28,6 +28,10 @@ Built in. Coconut, walnut, maple, azalea and flowering azalea trees fall, rot an
 - **Cutting under the crown:** breaking a crooked trunk right under its crown brings the leaves and coconuts down, like cutting a branch.
 
 Other mods' trees with crooked trunks can get the same treatment with the `sabletrees:slanted_trunks` tag (see [Block Tags](Block-Tags)).
+
+## TerraFirmaCraft
+
+TFC axes chip and fell trees like any other axe.
 
 ## Regions Unexplored
 

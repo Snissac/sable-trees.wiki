@@ -20,4 +20,4 @@ These values are **not saved**: they go back to the defaults when the game resta
 | `leafdecay <seconds>` | Average life of a leaf on a cut tree; 0 turns it off |
 | `damage <scale>` | Impact damage per unit of block energy; 0 turns it off |
 | `blast <force>` | How far explosions throw trees; 0 turns it off |
-| `bodylife <minutes>` | Minutes until a felled tree decomposes; default 720 (12 hours) |
+| `bodylife <minutes>` | Minutes until a felled tree decomposes; overrides the [Config](Config) until the game restarts |

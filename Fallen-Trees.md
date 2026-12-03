@@ -15,7 +15,7 @@ To move one first, use the [Log Hook](Log-Hook).
 
 ## Decay
 
-Felled trees darken and decompose after 12 real hours, so physics objects don't pile up in your world.
+Felled trees darken and decompose after 12 real hours (you can change this in the [Config](Config)), so physics objects don't pile up in your world.
 
 - **To keep one forever:** right-click it with a honeycomb to wax it.
 - **To undo that:** right-click it with an axe to scrape the wax off.
