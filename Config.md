@@ -6,11 +6,13 @@ In game: Mods list, Sable Trees, Config. The file is `config/sabletrees-common.t
 
 | Option | Values | Default | What it does |
 |---|---|---|---|
-| `chopMode` | `HITS`, `VANILLA` | `HITS` | **HITS:** each hit chips the trunk, and better axes need fewer hits. **VANILLA:** normal breaking time. |
+| `chopMode` | `HITS`, `VANILLA` | `HITS` | **HITS:** each hit chips the trunk, and better axes need fewer hits. **VANILLA:** normal breaking time. With the Dynamic Trees add-on it's always `VANILLA`. |
 | `fallenTrees` | `KEEP`, `BREAK` | `KEEP` | **KEEP:** a fallen tree stays as a physics body. **BREAK:** it breaks into its logs and leaf drops 2 seconds after settling. |
 | `lightningFellsTrees` | `true`, `false` | `true` | Lightning fells the tree it strikes. A lightning rod nearby protects it. |
 
 ## Create's Options
+
+In game, this screen only shows up with Create installed.
 
 | Option | Values | Default | What it does |
 |---|---|---|---|

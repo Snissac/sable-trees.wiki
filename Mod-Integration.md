@@ -46,7 +46,11 @@ Depend on Sable Trees as an optional or required mod, and only load this class w
 | `notchBase(original)` | `null` | Your own notched block instead of the core's |
 | `rottenLogBase(source)` | `null` | Your own rotten log instead of the core's |
 | `woodTextures(original)` | `null` | Textures for the core's stump blocks made from your log (side, top, stripped side, stripped top), when the core can't read them from the log's model. Since 0.6.0 |
-| `isThin(original)` | `false` | Your log is thin (8 px, like the Bountiful Fares fruit logs): its stumps use the thin shapes. Since 0.6.0 |
+| `isThin(original)` | `false` | Not used since 0.7.1: the thickness comes from your log's block shape |
+
+## Chopping by hits
+
+With `chopMode = HITS`, natural 1x1 and 2x2 trunks turn into `sabletrees:chipped_log` between the first hit and the notch. If your mod looks for your own log while a tree is being chopped, expect that block in its place.
 
 ## Example
 

@@ -14,6 +14,7 @@ How to play with the mod, no files involved.
 | [When a Tree Lands](When-a-Tree-Lands) | Dominoes, snapping branches, damage, rivers, TNT and lightning |
 | [Fallen Trees](Fallen-Trees) | Chopping them up, decay and wax |
 | [Stumps and Chopping Blocks](Stumps-and-Chopping-Blocks) | Roots, splitting planks, rotting and regrowing |
+| [Building with Logs](Building-with-Logs) | Log walls, stairs, slabs, poles and bundles |
 | [Log Hook](Log-Hook) | Dragging logs around, and its recipes |
 | [Advancements](Advancements) | The list, without the secret ones |
 | [Other Mods](Other-Mods) | Create, Aeronautics, Farmer's Delight, Bountiful Fares, Ecologics, Regions Unexplored, Dynamic Trees |
@@ -26,7 +27,7 @@ Files, commands and code.
 |---|---|
 | [Config](Config) | Every option in the config file |
 | [Commands](Commands) | Live tuning with `/sabletrees` |
-| [Block Tags](Block-Tags) | Adding trees and attachments from a datapack |
+| [Tags](Block-Tags) | Adding trees and attachments from a datapack, and the tags of the log pieces |
 | [Physics Properties](Physics-Properties) | Weight, friction and floating, and what other mods can change |
 | [Recipes](Recipes) | Changing or removing the recipes |
 | [Mod Integration](Mod-Integration) | Supporting your own tree mod from Java |
@@ -37,6 +38,6 @@ Files, commands and code.
 - [Report a bug](https://github.com/Snissac/sable-trees/issues)
 - [Discord](https://discord.gg/sRV7WqwNC7)
 
-Requires Minecraft 1.21.1, NeoForge and Sable. These pages describe version 0.6.0.
+Requires Minecraft 1.21.1, NeoForge and Sable. These pages describe version 0.9.0, out on December 24, 2026. What's new in it is marked "Since 0.9.0".
 
 *Sable Trees is an add-on and is not affiliated with the Sable team.*

@@ -19,6 +19,8 @@ Right-click a stump with an axe to level it into a chopping block.
 1. Right-click with a log in hand to put it on top.
 2. Strike it with an axe to split it into planks. You get 50% more than at a crafting table.
 
+It also takes log walls, stairs, slabs, poles and bundles apart. See [Building with Logs](Building-with-Logs).
+
 Right-click with an empty hand to take the log back. Chopping blocks never rot.
 
 ### With Farmer's Delight
