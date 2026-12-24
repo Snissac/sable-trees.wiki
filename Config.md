@@ -49,3 +49,13 @@ In game, this screen only shows up with Create installed.
 | `showArm` | `true` | Shows your arm during the swing. |
 
 Physics values are tuned with [Commands](Commands).
+
+## Wood from other mods
+
+This one has its own file, `config/sabletrees-startup.toml`, and needs a restart.
+
+| Option | Default | What it does |
+|---|---|---|
+| `moddedWoodPieces` | `true` | Log walls, stairs, slabs, poles and bundles in the wood of other mods. Use the same value on the server and on every client. |
+
+Turning it off removes those blocks from worlds that already have them.

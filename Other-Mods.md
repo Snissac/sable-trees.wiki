@@ -2,6 +2,8 @@
 
 Trees from other mods work if they use the standard log and leaf tags. Their stumps take the look of their own logs, and saplings come from their own leaves.
 
+Their wood also gets its own log walls, stairs, slabs, poles and bundles (see [Building with Logs](Building-with-Logs)), as long as the log is named like `fir_log` or `fir_stem` and has matching planks or a stripped version.
+
 ## Create and Create Aeronautics
 
 - **Mechanical saw on a standing tree:** fells it, leaving a stump.
@@ -31,7 +33,7 @@ Other mods' trees with crooked trunks can get the same treatment with the `sable
 
 ## TerraFirmaCraft
 
-TFC axes chip and fell trees like any other axe.
+TFC axes chip and fell trees like any other axe. There are no log walls or other log pieces in TFC wood.
 
 ## Regions Unexplored
 

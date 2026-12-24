@@ -2,7 +2,7 @@
 
 <img src="images/log_cabin.png" alt="A log cabin by a lake" width="640">
 
-Since 0.9.0, you can build with thin logs. They come in all ten vanilla woods, and each piece joins up with the ones next to it.
+Since 0.9.0, you can build with thin logs. They come in every vanilla wood and in the wood of most mods, and each piece joins up with the ones next to it.
 
 | Piece | Recipe | Makes |
 |---|---|---|
